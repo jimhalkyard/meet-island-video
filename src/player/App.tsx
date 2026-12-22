@@ -1,5 +1,6 @@
 import React, {useCallback, useEffect, useMemo, useRef, useState} from 'react';
 import {Player, PlayerRef} from '@remotion/player';
+import {prefetch} from 'remotion';
 import {
   Maximize,
   Minimize,
@@ -13,7 +14,7 @@ import {
 } from 'lucide-react';
 import timingsData from '../data/timings.json';
 import {SCENES, VIDEO_FPS, VIDEO_HEIGHT, VIDEO_WIDTH} from '../data/script';
-import {MeetIslandVideo} from '../MeetIslandVideo';
+import {MeetIslandVideo, resolveAudioSrc} from '../MeetIslandVideo';
 import {IslandShieldIcon} from '../components/Icons';
 
 const SPEEDS = [0.75, 1, 1.25, 1.5];
@@ -81,6 +82,19 @@ export const App: React.FC = () => {
   // Memoize inputProps so <Player> doesn't receive a new object 30 times/sec
   const inputProps = useMemo(() => ({showCaptions}), [showCaptions]);
 
+  // Prefetch all scene narration files (~1.6 MB total) into blob URLs so scene
+  // transitions never stall on cold network fetches.
+  useEffect(() => {
+    const handles = timingsData.scenes.map((scene) =>
+      prefetch(resolveAudioSrc(scene.audioFile), {
+        contentType: scene.audioFile.endsWith('.m4a') ? 'audio/mp4' : 'audio/mpeg',
+      })
+    );
+    return () => {
+      handles.forEach((h) => h.free());
+    };
+  }, []);
+
   // Sync mute state via PlayerRef API
   useEffect(() => {
     const p = playerRef.current;
@@ -134,8 +148,8 @@ export const App: React.FC = () => {
     [totalFrames]
   );
 
-  const togglePlay = useCallback(() => {
-    playerRef.current?.toggle();
+  const togglePlay = useCallback((e?: React.SyntheticEvent) => {
+    playerRef.current?.toggle(e);
   }, []);
 
   const jumpScene = useCallback(
@@ -174,7 +188,7 @@ export const App: React.FC = () => {
       }
       if (e.code === 'Space') {
         e.preventDefault();
-        togglePlay();
+        togglePlay(e as unknown as React.SyntheticEvent);
       } else if (e.key === 'ArrowRight') {
         e.preventDefault();
         seekTo(frameRef.current + VIDEO_FPS * 5);
