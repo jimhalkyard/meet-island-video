@@ -1,6 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Sequence, staticFile} from 'remotion';
 import timingsData from './data/timings.json';
+import {VIDEO_FPS} from './data/script';
 import {Scene0ColdOpen} from './scenes/Scene0ColdOpen';
 import {Scene1LobbyDecision} from './scenes/Scene1LobbyDecision';
 import {Scene2AdaptiveAudio} from './scenes/Scene2AdaptiveAudio';
@@ -15,7 +16,7 @@ export type MeetIslandVideoProps = {
   showCaptions?: boolean;
 };
 
-function resolveAudioSrc(audioFile: string): string {
+export function resolveAudioSrc(audioFile: string): string {
   // Remotion Studio / CLI render / stills set window.remotion_staticBase
   if (
     typeof window !== 'undefined' &&
@@ -54,8 +55,9 @@ export const MeetIslandVideo: React.FC<MeetIslandVideoProps> = ({showCaptions = 
             name={scene.title}
             from={scene.startFrame}
             durationInFrames={scene.durationInFrames}
+            premountFor={VIDEO_FPS * 2}
           >
-            <Audio src={resolveAudioSrc(scene.audioFile)} />
+            <Audio src={resolveAudioSrc(scene.audioFile)} pauseWhenBuffering />
             <SceneComponent cues={scene.cues} showCaptions={showCaptions} />
           </Sequence>
         );
