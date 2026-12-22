@@ -1,0 +1,27 @@
+# Dependencies & environments
+node_modules/
+.venv/
+
+# Build & Remotion artifacts
+dist/
+.remotion-bundle/
+output/*.mp4
+*.tsbuildinfo
+
+# Local secrets & logs
+.env
+.env.*
+npm-debug.log*
+
+# Python & audio temp artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.aiff
+public/audio/*.vtt
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db

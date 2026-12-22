@@ -1,0 +1,35 @@
+[project]
+name = "meet-island-video"
+version = "1.0.0"
+description = "TTS narration, caption, and timing pipeline for the Google Meet in Island explainer video."
+requires-python = ">=3.11"
+dependencies = [
+    "edge-tts>=7.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "pyright>=1.1.390",
+    "pytest>=8.0.0",
+    "ruff>=0.9.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.pyright]
+venvPath = "."
+venv = ".venv"
+pythonVersion = "3.13"
+typeCheckingMode = "standard"
+include = ["scripts", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

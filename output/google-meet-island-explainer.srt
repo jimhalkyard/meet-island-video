@@ -1,0 +1,323 @@
+1
+00:00:00,100 --> 00:00:02,462
+If you came here from a Zoom or Teams shop,
+
+2
+00:00:02,462 --> 00:00:05,044
+Google Meet probably feels deceptively familiar
+
+3
+00:00:05,044 --> 00:00:08,176
+right up until you deafen a conference room with feedback
+
+4
+00:00:08,176 --> 00:00:11,198
+or broadcast a floating video box over your own slides.
+
+5
+00:00:11,198 --> 00:00:14,084
+That's because Zoom and Teams are native OS apps,
+
+6
+00:00:14,084 --> 00:00:17,206
+while Meet runs inside our Island Enterprise Browser.
+
+7
+00:00:17,206 --> 00:00:18,638
+In under five minutes,
+
+8
+00:00:18,638 --> 00:00:23,584
+let's fix the exact muscle-memory traps that trip up experienced tech folks.
+
+9
+00:00:24,600 --> 00:00:28,760
+First: pick your role at the door, not after you barge in.
+
+10
+00:00:28,760 --> 00:00:32,739
+Zoom trained people to join a call first and mute second.
+
+11
+00:00:32,739 --> 00:00:36,549
+If you click Join now inside a hardware-equipped conference room,
+
+12
+00:00:36,549 --> 00:00:40,125
+your laptop speakers and mic create an instant feedback howl.
+
+13
+00:00:40,125 --> 00:00:44,168
+Instead, let the room hardware handle audio and video.
+
+14
+00:00:44,168 --> 00:00:46,431
+If you only need to project your screen,
+
+15
+00:00:46,431 --> 00:00:49,882
+don't even join in Companion Mode first just to click Present
+
+16
+00:00:49,882 --> 00:00:51,693
+that's a wasted two-step fumble.
+
+17
+00:00:51,693 --> 00:00:54,460
+Just click Present right from the lobby,
+
+18
+00:00:54,460 --> 00:00:57,573
+or type g.co/present in Island's address bar.
+
+19
+00:00:57,573 --> 00:01:02,358
+Only use g.co/companion when you want a silent second screen for chat,
+
+20
+00:01:02,358 --> 00:01:05,775
+Q&A, raising your hand, or checking into the room.
+
+21
+00:01:06,833 --> 00:01:09,460
+What if three of you duck into a small huddle
+
+22
+00:01:09,460 --> 00:01:12,204
+room that doesn't have dedicated Meet hardware?
+
+23
+00:01:12,204 --> 00:01:15,801
+Stop playing mute whack-a-mole between sentences.
+
+24
+00:01:15,801 --> 00:01:19,550
+Modern Google Meet uses Adaptive Audio to detect nearby laptops and
+
+25
+00:01:19,550 --> 00:01:23,467
+automatically merge your mics and speakers into one synchronized array
+
+26
+00:01:23,467 --> 00:01:26,656
+just look for the merged-audio badge in the People panel.
+
+27
+00:01:26,656 --> 00:01:30,733
+And if room acoustics or strict device policies block auto-detection,
+
+28
+00:01:30,733 --> 00:01:34,870
+fall back to the golden rule: one physical room equals one audio node.
+
+29
+00:01:34,870 --> 00:01:39,768
+Designate one laptop for audio, and put everyone else in Companion Mode.
+
+30
+00:01:40,800 --> 00:01:44,131
+Next: stop sharing your Entire Screen.
+
+31
+00:01:44,131 --> 00:01:47,123
+Native apps like Zoom tell your operating system to
+
+32
+00:01:47,123 --> 00:01:50,291
+hide their floating call controls from screen capture.
+
+33
+00:01:50,291 --> 00:01:54,027
+Meet's Automatic Picture-in-Picture window is a real Chromium window
+
+34
+00:01:54,027 --> 00:01:55,950
+so if you share your Entire Screen,
+
+35
+00:01:55,950 --> 00:02:00,126
+everyone watches a floating mini-Meet box sitting right on top of your work.
+
+36
+00:02:00,126 --> 00:02:03,955
+Worse, full-screen capture triggers macOS screen-recording
+
+37
+00:02:03,955 --> 00:02:06,860
+restarts and collides with Island DLP rules.
+
+38
+00:02:06,860 --> 00:02:10,011
+Default to sharing an Island Tab instead.
+
+39
+00:02:10,011 --> 00:02:14,379
+It stays cleanly inside the browser container, streams smoother frame rates,
+
+40
+00:02:14,379 --> 00:02:19,207
+hides desktop notifications, and makes your floating PiP invisible to everyone else.
+
+41
+00:02:19,207 --> 00:02:21,720
+Need to hop across tabs?
+
+42
+00:02:21,720 --> 00:02:25,483
+Just click Share this tab instead at the top of Island.
+
+43
+00:02:25,483 --> 00:02:28,658
+And if you genuinely must share a local IDE window,
+
+44
+00:02:28,658 --> 00:02:32,830
+disable Automatic Picture-in-Picture under Meet's General settings.
+
+45
+00:02:33,867 --> 00:02:36,690
+Because Island enforces enterprise browser headers,
+
+46
+00:02:36,690 --> 00:02:40,897
+you won't see the little Meet shortcut icon inside the Google Slides toolbar
+
+47
+00:02:40,897 --> 00:02:45,437
+and that tricks people into sharing a raw Slides editor window, filmstrip and all.
+
+48
+00:02:45,437 --> 00:02:47,274
+Don't do that.
+
+49
+00:02:47,274 --> 00:02:50,454
+The moment you share a Google Slides tab from inside Meet,
+
+50
+00:02:50,454 --> 00:02:53,195
+Meet unlocks native deck controls and your private
+
+51
+00:02:53,195 --> 00:02:55,552
+Speaker Notes right inside the call window.
+
+52
+00:02:55,552 --> 00:02:56,791
+From the People panel,
+
+53
+00:02:56,791 --> 00:02:59,607
+add teammates as Co-presenters so they can advance
+
+54
+00:02:59,607 --> 00:03:02,028
+their own slides without saying next slide,
+
+55
+00:03:02,028 --> 00:03:03,154
+please twenty times.
+
+56
+00:03:03,154 --> 00:03:05,399
+You can also pull up the Annotation bar
+
+57
+00:03:05,399 --> 00:03:08,507
+use Disappearing Ink or assign a Co-annotator to trace
+
+58
+00:03:08,507 --> 00:03:12,249
+architecture flows live without permanently cluttering the slide.
+
+59
+00:03:13,267 --> 00:03:17,439
+Here's a ten-second fix that saves hours of awkward silence.
+
+60
+00:03:17,439 --> 00:03:22,695
+In Zoom, holding the Spacebar to temporarily unmute works out of the box.
+
+61
+00:03:22,695 --> 00:03:26,002
+In Google Meet, Push-to-Talk is turned off by default
+
+62
+00:03:26,002 --> 00:03:29,060
+so newcomers hold Spacebar, talk into a dead mic,
+
+63
+00:03:29,060 --> 00:03:32,554
+or accidentally trigger whichever button last had focus.
+
+64
+00:03:32,554 --> 00:03:36,929
+Open Audio Settings once in Island and toggle Push-to-Talk on.
+
+65
+00:03:36,929 --> 00:03:39,480
+Pair that with Cmd/Ctrl + D for mic,
+
+66
+00:03:39,480 --> 00:03:43,307
+and E for camera, and stop hunting with your trackpad.
+
+67
+00:03:44,333 --> 00:03:47,562
+Walking back to your desk mid-call on your phone?
+
+68
+00:03:47,562 --> 00:03:50,085
+Open the invite in Island and click Switch here
+
+69
+00:03:50,085 --> 00:03:52,716
+Meet transfers the session cleanly and drops your
+
+70
+00:03:52,716 --> 00:03:55,508
+phone automatically so you don't spawn a ghost tile.
+
+71
+00:03:55,508 --> 00:03:59,960
+Once you're in, remember that layout controls are strictly local.
+
+72
+00:03:59,960 --> 00:04:03,093
+Minimizing your self-view doesn't turn off your camera,
+
+73
+00:04:03,093 --> 00:04:07,877
+and pinning a diagram or entering full-screen mode only changes your Island viewport
+
+74
+00:04:07,877 --> 00:04:09,016
+never anyone else's.
+
+75
+00:04:10,033 --> 00:04:14,384
+Finally, keep meeting notes inside our security perimeter.
+
+76
+00:04:14,384 --> 00:04:17,603
+Third-party recording bots get blocked for good reason
+
+77
+00:04:17,603 --> 00:04:20,762
+use Meet's built-in Gemini Take notes for me instead.
+
+78
+00:04:20,762 --> 00:04:22,610
+If you join four minutes late,
+
+79
+00:04:22,610 --> 00:04:26,859
+click Summary so far to catch up silently without derailing the room.
+
+80
+00:04:26,859 --> 00:04:30,840
+Pick your role in the lobby, share Island tabs instead of full screens,
+
+81
+00:04:30,840 --> 00:04:34,205
+turn on Push-to-Talk once, and let the browser work for you.

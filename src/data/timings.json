@@ -1,0 +1,529 @@
+{
+  "engine": "edge-tts",
+  "voice": "en-US-GuyNeural",
+  "rate": "-2%",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "totalDurationInFrames": 8364,
+  "totalDurationSec": 278.8,
+  "scenes": [
+    {
+      "id": "scene-0",
+      "index": 0,
+      "title": "The Desktop-App Trap",
+      "audioFile": "audio/scene-0.mp3",
+      "audioDurationSec": 23.64,
+      "padSec": 0.85,
+      "cues": [
+        {
+          "startSec": 0.1,
+          "endSec": 2.462,
+          "text": "If you came here from a Zoom or Teams shop,"
+        },
+        {
+          "startSec": 2.462,
+          "endSec": 5.044,
+          "text": "Google Meet probably feels deceptively familiar"
+        },
+        {
+          "startSec": 5.044,
+          "endSec": 8.176,
+          "text": "right up until you deafen a conference room with feedback"
+        },
+        {
+          "startSec": 8.176,
+          "endSec": 11.198,
+          "text": "or broadcast a floating video box over your own slides."
+        },
+        {
+          "startSec": 11.198,
+          "endSec": 14.084,
+          "text": "That's because Zoom and Teams are native OS apps,"
+        },
+        {
+          "startSec": 14.084,
+          "endSec": 17.206,
+          "text": "while Meet runs inside our Island Enterprise Browser."
+        },
+        {
+          "startSec": 17.206,
+          "endSec": 18.638,
+          "text": "In under five minutes,"
+        },
+        {
+          "startSec": 18.638,
+          "endSec": 23.584,
+          "text": "let's fix the exact muscle-memory traps that trip up experienced tech folks."
+        }
+      ],
+      "startFrame": 0,
+      "durationInFrames": 735,
+      "startSec": 0.0,
+      "durationSec": 24.5
+    },
+    {
+      "id": "scene-1",
+      "index": 1,
+      "title": "The Lobby Decision Tree",
+      "audioFile": "audio/scene-1.mp3",
+      "audioDurationSec": 41.352,
+      "padSec": 0.85,
+      "cues": [
+        {
+          "startSec": 0.1,
+          "endSec": 4.26,
+          "text": "First: pick your role at the door, not after you barge in."
+        },
+        {
+          "startSec": 4.26,
+          "endSec": 8.239,
+          "text": "Zoom trained people to join a call first and mute second."
+        },
+        {
+          "startSec": 8.239,
+          "endSec": 12.049,
+          "text": "If you click Join now inside a hardware-equipped conference room,"
+        },
+        {
+          "startSec": 12.049,
+          "endSec": 15.625,
+          "text": "your laptop speakers and mic create an instant feedback howl."
+        },
+        {
+          "startSec": 15.625,
+          "endSec": 19.668,
+          "text": "Instead, let the room hardware handle audio and video."
+        },
+        {
+          "startSec": 19.668,
+          "endSec": 21.931,
+          "text": "If you only need to project your screen,"
+        },
+        {
+          "startSec": 21.931,
+          "endSec": 25.382,
+          "text": "don't even join in Companion Mode first just to click Present"
+        },
+        {
+          "startSec": 25.382,
+          "endSec": 27.193,
+          "text": "that's a wasted two-step fumble."
+        },
+        {
+          "startSec": 27.193,
+          "endSec": 29.96,
+          "text": "Just click Present right from the lobby,"
+        },
+        {
+          "startSec": 29.96,
+          "endSec": 33.073,
+          "text": "or type g.co/present in Island's address bar."
+        },
+        {
+          "startSec": 33.073,
+          "endSec": 37.858,
+          "text": "Only use g.co/companion when you want a silent second screen for chat,"
+        },
+        {
+          "startSec": 37.858,
+          "endSec": 41.275,
+          "text": "Q&A, raising your hand, or checking into the room."
+        }
+      ],
+      "startFrame": 735,
+      "durationInFrames": 1267,
+      "startSec": 24.5,
+      "durationSec": 42.233
+    },
+    {
+      "id": "scene-2",
+      "index": 2,
+      "title": "Ad-Hoc Huddles",
+      "audioFile": "audio/scene-2.mp3",
+      "audioDurationSec": 33.096,
+      "padSec": 0.85,
+      "cues": [
+        {
+          "startSec": 0.1,
+          "endSec": 2.727,
+          "text": "What if three of you duck into a small huddle"
+        },
+        {
+          "startSec": 2.727,
+          "endSec": 5.471,
+          "text": "room that doesn't have dedicated Meet hardware?"
+        },
+        {
+          "startSec": 5.471,
+          "endSec": 9.068,
+          "text": "Stop playing mute whack-a-mole between sentences."
+        },
+        {
+          "startSec": 9.068,
+          "endSec": 12.817,
+          "text": "Modern Google Meet uses Adaptive Audio to detect nearby laptops and"
+        },
+        {
+          "startSec": 12.817,
+          "endSec": 16.734,
+          "text": "automatically merge your mics and speakers into one synchronized array"
+        },
+        {
+          "startSec": 16.734,
+          "endSec": 19.923,
+          "text": "just look for the merged-audio badge in the People panel."
+        },
+        {
+          "startSec": 19.923,
+          "endSec": 24.0,
+          "text": "And if room acoustics or strict device policies block auto-detection,"
+        },
+        {
+          "startSec": 24.0,
+          "endSec": 28.137,
+          "text": "fall back to the golden rule: one physical room equals one audio node."
+        },
+        {
+          "startSec": 28.137,
+          "endSec": 33.035,
+          "text": "Designate one laptop for audio, and put everyone else in Companion Mode."
+        }
+      ],
+      "startFrame": 2002,
+      "durationInFrames": 1019,
+      "startSec": 66.733,
+      "durationSec": 33.967
+    },
+    {
+      "id": "scene-3",
+      "index": 3,
+      "title": "Tab-First Sharing & Auto-PiP",
+      "audioFile": "audio/scene-3.mp3",
+      "audioDurationSec": 52.2,
+      "padSec": 0.85,
+      "cues": [
+        {
+          "startSec": 0.1,
+          "endSec": 3.431,
+          "text": "Next: stop sharing your Entire Screen."
+        },
+        {
+          "startSec": 3.431,
+          "endSec": 6.423,
+          "text": "Native apps like Zoom tell your operating system to"
+        },
+        {
+          "startSec": 6.423,
+          "endSec": 9.591,
+          "text": "hide their floating call controls from screen capture."
+        },
+        {
+          "startSec": 9.591,
+          "endSec": 13.327,
+          "text": "Meet's Automatic Picture-in-Picture window is a real Chromium window"
+        },
+        {
+          "startSec": 13.327,
+          "endSec": 15.25,
+          "text": "so if you share your Entire Screen,"
+        },
+        {
+          "startSec": 15.25,
+          "endSec": 19.426,
+          "text": "everyone watches a floating mini-Meet box sitting right on top of your work."
+        },
+        {
+          "startSec": 19.426,
+          "endSec": 23.255,
+          "text": "Worse, full-screen capture triggers macOS screen-recording"
+        },
+        {
+          "startSec": 23.255,
+          "endSec": 26.16,
+          "text": "restarts and collides with Island DLP rules."
+        },
+        {
+          "startSec": 26.16,
+          "endSec": 29.311,
+          "text": "Default to sharing an Island Tab instead."
+        },
+        {
+          "startSec": 29.311,
+          "endSec": 33.679,
+          "text": "It stays cleanly inside the browser container, streams smoother frame rates,"
+        },
+        {
+          "startSec": 33.679,
+          "endSec": 38.507,
+          "text": "hides desktop notifications, and makes your floating PiP invisible to everyone else."
+        },
+        {
+          "startSec": 38.507,
+          "endSec": 41.02,
+          "text": "Need to hop across tabs?"
+        },
+        {
+          "startSec": 41.02,
+          "endSec": 44.783,
+          "text": "Just click Share this tab instead at the top of Island."
+        },
+        {
+          "startSec": 44.783,
+          "endSec": 47.958,
+          "text": "And if you genuinely must share a local IDE window,"
+        },
+        {
+          "startSec": 47.958,
+          "endSec": 52.13,
+          "text": "disable Automatic Picture-in-Picture under Meet's General settings."
+        }
+      ],
+      "startFrame": 3021,
+      "durationInFrames": 1592,
+      "startSec": 100.7,
+      "durationSec": 53.067
+    },
+    {
+      "id": "scene-4",
+      "index": 4,
+      "title": "Pro Google Slides Delivery",
+      "audioFile": "audio/scene-4.mp3",
+      "audioDurationSec": 38.544,
+      "padSec": 0.85,
+      "cues": [
+        {
+          "startSec": 0.1,
+          "endSec": 2.923,
+          "text": "Because Island enforces enterprise browser headers,"
+        },
+        {
+          "startSec": 2.923,
+          "endSec": 7.13,
+          "text": "you won't see the little Meet shortcut icon inside the Google Slides toolbar"
+        },
+        {
+          "startSec": 7.13,
+          "endSec": 11.67,
+          "text": "and that tricks people into sharing a raw Slides editor window, filmstrip and all."
+        },
+        {
+          "startSec": 11.67,
+          "endSec": 13.507,
+          "text": "Don't do that."
+        },
+        {
+          "startSec": 13.507,
+          "endSec": 16.687,
+          "text": "The moment you share a Google Slides tab from inside Meet,"
+        },
+        {
+          "startSec": 16.687,
+          "endSec": 19.428,
+          "text": "Meet unlocks native deck controls and your private"
+        },
+        {
+          "startSec": 19.428,
+          "endSec": 21.785,
+          "text": "Speaker Notes right inside the call window."
+        },
+        {
+          "startSec": 21.785,
+          "endSec": 23.024,
+          "text": "From the People panel,"
+        },
+        {
+          "startSec": 23.024,
+          "endSec": 25.84,
+          "text": "add teammates as Co-presenters so they can advance"
+        },
+        {
+          "startSec": 25.84,
+          "endSec": 28.261,
+          "text": "their own slides without saying next slide,"
+        },
+        {
+          "startSec": 28.261,
+          "endSec": 29.387,
+          "text": "please twenty times."
+        },
+        {
+          "startSec": 29.387,
+          "endSec": 31.632,
+          "text": "You can also pull up the Annotation bar"
+        },
+        {
+          "startSec": 31.632,
+          "endSec": 34.74,
+          "text": "use Disappearing Ink or assign a Co-annotator to trace"
+        },
+        {
+          "startSec": 34.74,
+          "endSec": 38.482,
+          "text": "architecture flows live without permanently cluttering the slide."
+        }
+      ],
+      "startFrame": 4613,
+      "durationInFrames": 1182,
+      "startSec": 153.767,
+      "durationSec": 39.4
+    },
+    {
+      "id": "scene-5",
+      "index": 5,
+      "title": "Opt-In Muscle Memory",
+      "audioFile": "audio/scene-5.mp3",
+      "audioDurationSec": 30.192,
+      "padSec": 0.85,
+      "cues": [
+        {
+          "startSec": 0.1,
+          "endSec": 4.272,
+          "text": "Here's a ten-second fix that saves hours of awkward silence."
+        },
+        {
+          "startSec": 4.272,
+          "endSec": 9.528,
+          "text": "In Zoom, holding the Spacebar to temporarily unmute works out of the box."
+        },
+        {
+          "startSec": 9.528,
+          "endSec": 12.835,
+          "text": "In Google Meet, Push-to-Talk is turned off by default"
+        },
+        {
+          "startSec": 12.835,
+          "endSec": 15.893,
+          "text": "so newcomers hold Spacebar, talk into a dead mic,"
+        },
+        {
+          "startSec": 15.893,
+          "endSec": 19.387,
+          "text": "or accidentally trigger whichever button last had focus."
+        },
+        {
+          "startSec": 19.387,
+          "endSec": 23.762,
+          "text": "Open Audio Settings once in Island and toggle Push-to-Talk on."
+        },
+        {
+          "startSec": 23.762,
+          "endSec": 26.313,
+          "text": "Pair that with Cmd/Ctrl + D for mic,"
+        },
+        {
+          "startSec": 26.313,
+          "endSec": 30.14,
+          "text": "and E for camera, and stop hunting with your trackpad."
+        }
+      ],
+      "startFrame": 5795,
+      "durationInFrames": 932,
+      "startSec": 193.167,
+      "durationSec": 31.067
+    },
+    {
+      "id": "scene-6",
+      "index": 6,
+      "title": "Switch Here & Local Viewport",
+      "audioFile": "audio/scene-6.mp3",
+      "audioDurationSec": 24.84,
+      "padSec": 0.85,
+      "cues": [
+        {
+          "startSec": 0.1,
+          "endSec": 3.329,
+          "text": "Walking back to your desk mid-call on your phone?"
+        },
+        {
+          "startSec": 3.329,
+          "endSec": 5.852,
+          "text": "Open the invite in Island and click Switch here"
+        },
+        {
+          "startSec": 5.852,
+          "endSec": 8.483,
+          "text": "Meet transfers the session cleanly and drops your"
+        },
+        {
+          "startSec": 8.483,
+          "endSec": 11.275,
+          "text": "phone automatically so you don't spawn a ghost tile."
+        },
+        {
+          "startSec": 11.275,
+          "endSec": 15.727,
+          "text": "Once you're in, remember that layout controls are strictly local."
+        },
+        {
+          "startSec": 15.727,
+          "endSec": 18.86,
+          "text": "Minimizing your self-view doesn't turn off your camera,"
+        },
+        {
+          "startSec": 18.86,
+          "endSec": 23.644,
+          "text": "and pinning a diagram or entering full-screen mode only changes your Island viewport"
+        },
+        {
+          "startSec": 23.644,
+          "endSec": 24.783,
+          "text": "never anyone else's."
+        }
+      ],
+      "startFrame": 6727,
+      "durationInFrames": 771,
+      "startSec": 224.233,
+      "durationSec": 25.7
+    },
+    {
+      "id": "scene-7",
+      "index": 7,
+      "title": "Enterprise-Safe AI & Wrap",
+      "audioFile": "audio/scene-7.mp3",
+      "audioDurationSec": 24.336,
+      "padSec": 4.5,
+      "cues": [
+        {
+          "startSec": 0.1,
+          "endSec": 4.451,
+          "text": "Finally, keep meeting notes inside our security perimeter."
+        },
+        {
+          "startSec": 4.451,
+          "endSec": 7.67,
+          "text": "Third-party recording bots get blocked for good reason"
+        },
+        {
+          "startSec": 7.67,
+          "endSec": 10.829,
+          "text": "use Meet's built-in Gemini Take notes for me instead."
+        },
+        {
+          "startSec": 10.829,
+          "endSec": 12.677,
+          "text": "If you join four minutes late,"
+        },
+        {
+          "startSec": 12.677,
+          "endSec": 16.926,
+          "text": "click Summary so far to catch up silently without derailing the room."
+        },
+        {
+          "startSec": 16.926,
+          "endSec": 20.907,
+          "text": "Pick your role in the lobby, share Island tabs instead of full screens,"
+        },
+        {
+          "startSec": 20.907,
+          "endSec": 24.272,
+          "text": "turn on Push-to-Talk once, and let the browser work for you."
+        }
+      ],
+      "startFrame": 7498,
+      "durationInFrames": 866,
+      "startSec": 249.933,
+      "durationSec": 28.867
+    }
+  ]
+}

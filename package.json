@@ -1,0 +1,33 @@
+{
+  "name": "meet-island-video",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173",
+    "tts": "uv run python scripts/generate-tts.py",
+    "tts:rebuild": "uv run python scripts/generate-tts.py --rebuild-cues",
+    "py:check": "uv run ruff check scripts tests && uv run pyright && uv run pytest",
+    "studio": "remotion studio src/index.ts",
+    "stills": "node scripts/render-stills.mjs",
+    "render": "remotion render src/index.ts MeetIslandVideo output/google-meet-island-explainer.mp4 --concurrency=50%",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/player": "4.0.551",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@remotion/cli": "4.0.551",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5"
+  }
+}

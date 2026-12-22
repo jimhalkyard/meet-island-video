@@ -1,0 +1,116 @@
+[
+  {
+    "id": "scene-0",
+    "index": 0,
+    "shortLabel": "00 · Cold Open",
+    "title": "The Desktop-App Trap",
+    "subtitle": "Unlearning native OS muscle memory in Island",
+    "onScreenText": [
+      "Google Meet in Island: Unlearning Desktop-App Muscle Memory"
+    ],
+    "voiceover": "If you came here from a Zoom or Teams shop, Google Meet probably feels deceptively familiar—right up until you deafen a conference room with feedback or broadcast a floating video box over your own slides. That’s because Zoom and Teams are native OS apps, while Meet runs inside our Island Enterprise Browser. In under five minutes, let's fix the exact muscle-memory traps that trip up experienced tech folks.",
+    "ttsText": "If you came here from a Zoom or Teams shop, Google Meet probably feels deceptively familiar — right up until you deafen a conference room with feedback or broadcast a floating video box over your own slides. That's because Zoom and Teams are native OS apps, while Meet runs inside our Island Enterprise Browser. In under five minutes, let's fix the exact muscle-memory traps that trip up experienced tech folks.",
+    "padSec": 0.85
+  },
+  {
+    "id": "scene-1",
+    "index": 1,
+    "shortLabel": "01 · Lobby Entry",
+    "title": "The Lobby Decision Tree",
+    "subtitle": "Join now vs. g.co/present vs. g.co/companion",
+    "onScreenText": [
+      "In a Room + Sharing Only → g.co/present",
+      "In a Room + Chat / Polls / Hand-Raise → g.co/companion",
+      "Never click \"Join now\" inside an active conference room"
+    ],
+    "voiceover": "First: pick your role at the door, not after you barge in. Zoom trained people to join a call first and mute second. If you click 'Join now' inside a hardware-equipped conference room, your laptop speakers and mic create an instant feedback howl. Instead, let the room hardware handle audio and video. If you only need to project your screen, don't even join in Companion Mode first just to click Present—that's a wasted two-step fumble. Just click 'Present' right from the lobby, or type `g.co/present` in Island's address bar. Only use `g.co/companion` when you want a silent second screen for chat, Q&A, raising your hand, or checking into the room.",
+    "ttsText": "First: pick your role at the door, not after you barge in. Zoom trained people to join a call first and mute second. If you click Join now inside a hardware-equipped conference room, your laptop speakers and mic create an instant feedback howl. Instead, let the room hardware handle audio and video. If you only need to project your screen, don't even join in Companion Mode first just to click Present — that's a wasted two-step fumble. Just click Present right from the lobby, or type g dot co slash present in Island's address bar. Only use g dot co slash companion when you want a silent second screen for chat, Q and A, raising your hand, or checking into the room.",
+    "padSec": 0.85
+  },
+  {
+    "id": "scene-2",
+    "index": 2,
+    "shortLabel": "02 · Adaptive Audio",
+    "title": "Ad-Hoc Huddles",
+    "subtitle": "No room hardware? One room, one audio node",
+    "onScreenText": [
+      "No Room Hardware? Use Adaptive Audio (or 1 Mic + Companion Mode)"
+    ],
+    "voiceover": "What if three of you duck into a small huddle room that doesn't have dedicated Meet hardware? Stop playing mute whack-a-mole between sentences. Modern Google Meet uses Adaptive Audio to detect nearby laptops and automatically merge your mics and speakers into one synchronized array—just look for the merged-audio badge in the People panel. And if room acoustics or strict device policies block auto-detection, fall back to the golden rule: one physical room equals one audio node. Designate one laptop for audio, and put everyone else in Companion Mode.",
+    "ttsText": "What if three of you duck into a small huddle room that doesn't have dedicated Meet hardware? Stop playing mute whack-a-mole between sentences. Modern Google Meet uses Adaptive Audio to detect nearby laptops and automatically merge your mics and speakers into one synchronized array — just look for the merged-audio badge in the People panel. And if room acoustics or strict device policies block auto-detection, fall back to the golden rule: one physical room equals one audio node. Designate one laptop for audio, and put everyone else in Companion Mode.",
+    "padSec": 0.85
+  },
+  {
+    "id": "scene-3",
+    "index": 3,
+    "shortLabel": "03 · Tab Sharing",
+    "title": "Tab-First Sharing & Auto-PiP",
+    "subtitle": "Killing the floating mini-Meet overlay",
+    "onScreenText": [
+      "Default to: Present Now → Island Tab",
+      "Switch tabs seamlessly with \"Share this tab instead\"",
+      "Sharing an IDE Window? Toggle off Auto-PiP in Settings > General"
+    ],
+    "voiceover": "Next: stop sharing your Entire Screen. Native apps like Zoom tell your operating system to hide their floating call controls from screen capture. Meet’s Automatic Picture-in-Picture window is a real Chromium window—so if you share your Entire Screen, everyone watches a floating mini-Meet box sitting right on top of your work. Worse, full-screen capture triggers macOS screen-recording restarts and collides with Island DLP rules. Default to sharing an Island Tab instead. It stays cleanly inside the browser container, streams smoother frame rates, hides desktop notifications, and makes your floating PiP invisible to everyone else. Need to hop across tabs? Just click 'Share this tab instead' at the top of Island. And if you genuinely must share a local IDE window, disable Automatic Picture-in-Picture under Meet's General settings.",
+    "ttsText": "Next: stop sharing your Entire Screen. Native apps like Zoom tell your operating system to hide their floating call controls from screen capture. Meet's Automatic Picture-in-Picture window is a real Chromium window — so if you share your Entire Screen, everyone watches a floating mini-Meet box sitting right on top of your work. Worse, full-screen capture triggers macOS screen-recording restarts and collides with Island D L P rules. Default to sharing an Island Tab instead. It stays cleanly inside the browser container, streams smoother frame rates, hides desktop notifications, and makes your floating PiP invisible to everyone else. Need to hop across tabs? Just click Share this tab instead at the top of Island. And if you genuinely must share a local I D E window, disable Automatic Picture-in-Picture under Meet's General settings.",
+    "padSec": 0.85
+  },
+  {
+    "id": "scene-4",
+    "index": 4,
+    "shortLabel": "04 · Slides Studio",
+    "title": "Pro Google Slides Delivery",
+    "subtitle": "Native notes, co-presenters & disappearing ink",
+    "onScreenText": [
+      "Share a Slides Tab → Native Speaker Notes + Slide Controls in Meet",
+      "Add Co-Presenters (No more \"Next slide, please\")",
+      "Use Disappearing Ink for live technical walkthroughs"
+    ],
+    "voiceover": "Because Island enforces enterprise browser headers, you won't see the little Meet shortcut icon inside the Google Slides toolbar—and that tricks people into sharing a raw Slides editor window, filmstrip and all. Don't do that. The moment you share a Google Slides tab from inside Meet, Meet unlocks native deck controls and your private Speaker Notes right inside the call window. From the People panel, add teammates as Co-presenters so they can advance their own slides without saying 'next slide, please' twenty times. You can also pull up the Annotation bar—use Disappearing Ink or assign a Co-annotator to trace architecture flows live without permanently cluttering the slide.",
+    "ttsText": "Because Island enforces enterprise browser headers, you won't see the little Meet shortcut icon inside the Google Slides toolbar — and that tricks people into sharing a raw Slides editor window, filmstrip and all. Don't do that. The moment you share a Google Slides tab from inside Meet, Meet unlocks native deck controls and your private Speaker Notes right inside the call window. From the People panel, add teammates as Co-presenters so they can advance their own slides without saying next slide, please twenty times. You can also pull up the Annotation bar — use Disappearing Ink or assign a Co-annotator to trace architecture flows live without permanently cluttering the slide.",
+    "padSec": 0.85
+  },
+  {
+    "id": "scene-5",
+    "index": 5,
+    "shortLabel": "05 · Push-to-Talk",
+    "title": "Opt-In Muscle Memory",
+    "subtitle": "Spacebar Push-to-Talk & keyboard shortcuts",
+    "onScreenText": [
+      "Settings > Audio > Enable \"Push to talk\" (OFF by default!)",
+      "Hold Spacebar: Speak | Cmd/Ctrl + D: Mic | Cmd/Ctrl + E: Cam"
+    ],
+    "voiceover": "Here’s a ten-second fix that saves hours of awkward silence. In Zoom, holding the Spacebar to temporarily unmute works out of the box. In Google Meet, Push-to-Talk is turned off by default—so newcomers hold Spacebar, talk into a dead mic, or accidentally trigger whichever button last had focus. Open Audio Settings once in Island and toggle Push-to-Talk on. Pair that with `Command` or `Control + D` for mic and `E` for camera, and stop hunting with your trackpad.",
+    "ttsText": "Here's a ten-second fix that saves hours of awkward silence. In Zoom, holding the Spacebar to temporarily unmute works out of the box. In Google Meet, Push-to-Talk is turned off by default — so newcomers hold Spacebar, talk into a dead mic, or accidentally trigger whichever button last had focus. Open Audio Settings once in Island and toggle Push-to-Talk on. Pair that with Command or Control plus D for mic, and E for camera, and stop hunting with your trackpad.",
+    "padSec": 0.85
+  },
+  {
+    "id": "scene-6",
+    "index": 6,
+    "shortLabel": "06 · Handoffs",
+    "title": "Switch Here & Local Viewport",
+    "subtitle": "Seamless device transfers & local layout controls",
+    "onScreenText": [
+      "Moving Mobile → Desk: Click \"Switch here\" (No ghost tiles)",
+      "Pinning & Hiding Self-View = Local to YOUR Island tab only"
+    ],
+    "voiceover": "Walking back to your desk mid-call on your phone? Open the invite in Island and click 'Switch here'—Meet transfers the session cleanly and drops your phone automatically so you don't spawn a ghost tile. Once you're in, remember that layout controls are strictly local. Minimizing your self-view doesn't turn off your camera, and pinning a diagram or entering full-screen mode only changes your Island viewport—never anyone else's.",
+    "ttsText": "Walking back to your desk mid-call on your phone? Open the invite in Island and click Switch here — Meet transfers the session cleanly and drops your phone automatically so you don't spawn a ghost tile. Once you're in, remember that layout controls are strictly local. Minimizing your self-view doesn't turn off your camera, and pinning a diagram or entering full-screen mode only changes your Island viewport — never anyone else's.",
+    "padSec": 0.85
+  },
+  {
+    "id": "scene-7",
+    "index": 7,
+    "shortLabel": "07 · AI Hygiene",
+    "title": "Enterprise-Safe AI & Wrap",
+    "subtitle": "Native Gemini notes & 4-line checklist",
+    "onScreenText": [
+      "Late? Read Gemini \"Summary so far\" — Don't derail the room",
+      "Keep transcripts native (No shadow-IT recorder bots)",
+      "1. g.co/present in rooms  ·  2. Share Island Tabs  ·  3. Enable Spacebar PTT  ·  4. Use Native Slides & Gemini"
+    ],
+    "voiceover": "Finally, keep meeting notes inside our security perimeter. Third-party recording bots get blocked for good reason—use Meet's built-in Gemini 'Take notes for me' instead. If you join four minutes late, click 'Summary so far' to catch up silently without derailing the room. Pick your role in the lobby, share Island tabs instead of full screens, turn on Push-to-Talk once, and let the browser work for you.",
+    "ttsText": "Finally, keep meeting notes inside our security perimeter. Third-party recording bots get blocked for good reason — use Meet's built-in Gemini Take notes for me instead. If you join four minutes late, click Summary so far to catch up silently without derailing the room. Pick your role in the lobby, share Island tabs instead of full screens, turn on Push-to-Talk once, and let the browser work for you.",
+    "padSec": 4.5
+  }
+]
