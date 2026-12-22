@@ -222,7 +222,7 @@ npm run stills
    ./serve-explainer.sh 4173
    # or: npm run preview
    ```
-3. Publish `dist/` to any static host (Netlify, Cloudflare Pages, S3, internal web server) or **GitHub Pages** by configuring a GitHub Actions workflow that runs `npm ci && npm run build` and uploads `dist/` with `actions/upload-pages-artifact` + `actions/deploy-pages`.
+3. **GitHub Pages (configured):** Pushing to `main` automatically runs `.github/workflows/deploy-pages.yml` (`npm ci`, `npm run typecheck`, `npm run build`) and publishes `dist/` to https://jimhalkyard.github.io/meet-island-video/. You can also upload `dist/` to any other static host (Netlify, Cloudflare Pages, S3, or an internal web server).
 
 ### MP4 Video & Subtitles
 
